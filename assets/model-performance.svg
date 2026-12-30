@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+<title id="t">Test accuracy comparison</title><desc id="d">Perceptron accuracy 86.67 percent and Artificial Neural Network accuracy 93.33 percent.</desc>
+<rect width="900" height="430" rx="18" fill="#11182d"/><g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="48" y="58" fill="#fff" font-size="27" font-weight="750">MODEL PERFORMANCE</text><text x="48" y="88" fill="#aab6d6" font-size="15">Test accuracy · 30 held-out observations</text>
+<g stroke="#39435f" stroke-width="1"><path d="M230 130V345M350 130V345M470 130V345M590 130V345M710 130V345M830 130V345"/></g>
+<g fill="#aab6d6" font-size="13"><text x="230" y="375" text-anchor="middle">0%</text><text x="350" y="375" text-anchor="middle">20%</text><text x="470" y="375" text-anchor="middle">40%</text><text x="590" y="375" text-anchor="middle">60%</text><text x="710" y="375" text-anchor="middle">80%</text><text x="830" y="375" text-anchor="middle">100%</text></g>
+<text x="48" y="192" fill="#e6eaff" font-size="18" font-weight="650">Perceptron</text><rect x="230" y="160" width="520" height="48" rx="9" fill="#7e8ee8"/><text x="765" y="191" fill="#fff" font-size="19" font-weight="750">86.67%</text>
+<text x="48" y="292" fill="#e6eaff" font-size="18" font-weight="650">ANN</text><rect x="230" y="260" width="560" height="48" rx="9" fill="#39c5b0"/><text x="805" y="291" fill="#fff" font-size="19" font-weight="750">93.33%</text>
+<rect x="48" y="395" width="804" height="1" fill="#39435f"/><text x="48" y="416" fill="#aab6d6" font-size="12">Observed notebook results · ANN test loss: 0.1312</text>
+</g></svg>
