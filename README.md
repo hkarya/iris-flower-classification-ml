@@ -22,7 +22,7 @@ The goal of this project is to classify an Iris flower into one of three species
 
 ## Dataset
 
-The Iris dataset contains 150 observations, four numeric input features and one target column. The classes are balanced, with 50 observations per species.
+The CSV in this repository is the classic Iris dataset, sourced from the [Seaborn example-data repository](https://github.com/mwaskom/seaborn-data/blob/master/iris.csv). The Iris dataset contains 150 observations, four numeric input features and one target column. The classes are balanced, with 50 observations per species.
 
 | Feature | Description |
 |---|---|
