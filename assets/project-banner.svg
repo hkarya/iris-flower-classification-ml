@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Iris Flower Classification — Machine Learning and ANN</title><desc id="d">A dark indigo technology banner with an illustrated iris flower, data points, and project title.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152f"/><stop offset=".55" stop-color="#24245a"/><stop offset="1" stop-color="#123d52"/></linearGradient>
+ <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5b5e8"/><stop offset=".55" stop-color="#9c83ee"/><stop offset="1" stop-color="#4f6bdc"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f4d18b"/><stop offset="1" stop-color="#f3a9c9"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<circle cx="1010" cy="170" r="140" fill="#7568d9" opacity=".12"/>
+<circle cx="1010" cy="170" r="105" fill="none" stroke="#a8b4ff" stroke-opacity=".25" stroke-width="1.5"/>
+<g fill="none" stroke="#9eafff" stroke-opacity=".28" stroke-width="1.4"><path d="M820 70L920 118L1010 55L1110 110L1155 205"/><path d="M850 260L935 205L1040 280L1130 240"/><path d="M920 118L935 205L1010 170L1110 110"/></g>
+<g fill="#d6ddff"><circle cx="820" cy="70" r="4"/><circle cx="920" cy="118" r="4"/><circle cx="1010" cy="55" r="4"/><circle cx="1110" cy="110" r="4"/><circle cx="1155" cy="205" r="4"/><circle cx="850" cy="260" r="4"/><circle cx="935" cy="205" r="4"/><circle cx="1040" cy="280" r="4"/><circle cx="1130" cy="240" r="4"/></g>
+<g transform="translate(1000 174)" filter="url(#glow)">
+ <path d="M0 10C-78-25-87-100-25-105C5-108 14-48 0 10Z" fill="url(#petal)"/>
+ <path d="M0 10C-18-75 28-123 63-91C84-71 40-16 0 10Z" fill="url(#petal)"/>
+ <path d="M0 10C35-45 108-47 105-5C102 26 39 37 0 10Z" fill="url(#petal)"/>
+ <path d="M0 10C66 29 72 96 31 104C1 110-17 49 0 10Z" fill="url(#petal)"/>
+ <path d="M0 10C-37 77-102 64-96 23C-92-6-31-17 0 10Z" fill="url(#petal)"/>
+ <path d="M0 10C-89 3-116-58-81-82C-55-100-8-43 0 10Z" fill="url(#petal)"/>
+ <circle r="13" fill="#f6d58d"/><circle r="5" fill="#fff1c4"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="70" y="92" fill="#b9c5ff" font-size="16" font-weight="700" letter-spacing="4">MACHINE LEARNING PROJECT</text>
+ <text x="68" y="165" fill="#fff" font-size="49" font-weight="800">IRIS FLOWER</text>
+ <text x="68" y="222" fill="#fff" font-size="49" font-weight="800">CLASSIFICATION</text>
+ <rect x="72" y="252" width="470" height="2" fill="url(#gold)"/>
+ <text x="72" y="292" fill="#d6dcff" font-size="20">Perceptron  ·  Artificial Neural Network</text>
+ <g font-size="13" font-weight="700"><rect x="72" y="314" width="94" height="27" rx="13" fill="#344079"/><text x="119" y="332" fill="#fff" text-anchor="middle">PYTHON</text><rect x="176" y="314" width="120" height="27" rx="13" fill="#344079"/><text x="236" y="332" fill="#fff" text-anchor="middle">SCIKIT-LEARN</text><rect x="306" y="314" width="105" height="27" rx="13" fill="#344079"/><text x="358" y="332" fill="#fff" text-anchor="middle">TENSORFLOW</text></g>
+</g></svg>
