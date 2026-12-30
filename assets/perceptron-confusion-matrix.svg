@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t d">
+<title id="t">Perceptron confusion matrix</title><desc id="d">Confusion matrix for 30 test observations: Setosa 10 correct; Versicolor 7 correct and 3 predicted Virginica; Virginica 9 correct and 1 predicted Versicolor.</desc>
+<rect width="760" height="470" rx="18" fill="#11182d"/><g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="42" y="55" fill="#fff" font-size="25" font-weight="750">PERCEPTRON · CONFUSION MATRIX</text>
+<text x="420" y="100" fill="#aab6d6" font-size="13" text-anchor="middle">Predicted label</text>
+<g fill="#cbd4f1" font-size="14"><text x="330" y="145" text-anchor="middle">Setosa</text><text x="460" y="145" text-anchor="middle">Versicolor</text><text x="590" y="145" text-anchor="middle">Virginica</text></g>
+<text x="82" y="282" fill="#aab6d6" font-size="13" transform="rotate(-90 82 282)" text-anchor="middle">Actual label</text>
+<g fill="#cbd4f1" font-size="14" text-anchor="end"><text x="230" y="207">Setosa</text><text x="230" y="287">Versicolor</text><text x="230" y="367">Virginica</text></g>
+<g><rect x="270" y="166" width="120" height="70" rx="8" fill="#2c8b7e"/><rect x="400" y="166" width="120" height="70" rx="8" fill="#26314c"/><rect x="530" y="166" width="120" height="70" rx="8" fill="#26314c"/>
+<rect x="270" y="246" width="120" height="70" rx="8" fill="#26314c"/><rect x="400" y="246" width="120" height="70" rx="8" fill="#268e80"/><rect x="530" y="246" width="120" height="70" rx="8" fill="#6d568e"/>
+<rect x="270" y="326" width="120" height="70" rx="8" fill="#26314c"/><rect x="400" y="326" width="120" height="70" rx="8" fill="#6d568e"/><rect x="530" y="326" width="120" height="70" rx="8" fill="#268e80"/></g>
+<g fill="#fff" font-size="24" font-weight="750" text-anchor="middle"><text x="330" y="210">10</text><text x="460" y="290">7</text><text x="590" y="290">3</text><text x="460" y="370">1</text><text x="590" y="370">9</text></g>
+<text x="42" y="440" fill="#aab6d6" font-size="12">Counts derived from the saved Perceptron classification report (30 test samples).</text>
+</g></svg>
